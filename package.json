@@ -1,0 +1,40 @@
+{
+  "name": "@zimdarsj/mcp-calendar",
+  "version": "0.1.1",
+  "description": "MCP server that connects Claude to your Google Calendar or any ICS feed.",
+  "homepage": "https://github.com/zimdarsj/mcp-calendar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zimdarsj/mcp-calendar.git"
+  },
+  "keywords": ["mcp", "calendar", "claude", "ics", "google-calendar"],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev:calendar": "tsx watch src/calendar/index.ts",
+    "start:calendar": "node dist/calendar/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "inspect:calendar": "npm run build && npx @modelcontextprotocol/inspector node dist/calendar/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "bin": "./dist/calendar/index.js",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-ical": "^0.20.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

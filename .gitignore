@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.env
+.env.local
+.DS_Store
+.vitest-cache/
+
+# Never commit a calendar export with real data — fixtures only
+*.ics
+!tests/fixtures/*.ics
